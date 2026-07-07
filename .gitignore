@@ -1,0 +1,101 @@
+############################
+# Build results
+############################
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+out/
+publish/
+
+############################
+# Visual Studio
+############################
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+
+############################
+# Rider / VS Code
+############################
+.idea/
+.vscode/
+
+############################
+# .NET
+############################
+*.cache
+*.pdb
+*.mdb
+*.opendb
+*.dbmdl
+*.jfm
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+############################
+# NuGet
+############################
+*.nupkg
+*.snupkg
+packages/
+!packages/build/
+*.nuget.props
+*.nuget.targets
+
+############################
+# Logs
+############################
+*.log
+logs/
+log/
+
+############################
+# Test Results
+############################
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+############################
+# Publish
+############################
+publish/
+wwwroot/uploads/
+
+############################
+# OS Files
+############################
+.DS_Store
+Thumbs.db
+desktop.ini
+
+############################
+# Environment files
+############################
+.env
+.env.*
+appsettings.Development.json
+secrets.json
+
+############################
+# Azure / IIS
+############################
+*.publishsettings
+
+############################
+# Temporary files
+############################
+*.tmp
+*.temp
+*.bak
+*.orig
+*.swp
